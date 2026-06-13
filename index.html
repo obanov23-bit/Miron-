@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Богдан Кучурик</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(145deg, #2b2d42 0%, #1e1f2c 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+            padding: 20px;
+        }
+
+        .hero {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            border-radius: 80px;
+            padding: 3rem 5rem;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 30px 45px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            transition: all 0.4s ease;
+        }
+
+        .hero:hover {
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 40px 55px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            font-size: 5rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+            background: linear-gradient(135deg, #f9d423, #ff4e50);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 0.5rem;
+        }
+
+        .sub {
+            font-size: 1.4rem;
+            color: #f0f0f0;
+            opacity: 0.9;
+            border-top: 2px dashed rgba(255,255,255,0.4);
+            display: inline-block;
+            padding-top: 1rem;
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        .emoji-badge {
+            margin-top: 1.8rem;
+            font-size: 2.5rem;
+            letter-spacing: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 2rem 1.5rem;
+                border-radius: 50px;
+            }
+            h1 {
+                font-size: 2.2rem;
+                letter-spacing: 2px;
+            }
+            .sub {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Богдан Кучурик</h1>
+        <div class="sub">👨🏿 и жирный негр 👨🏿</div>
+        <div class="emoji-badge">💩 🤡 🥚</div>
+    </div>
+</body>
+</html>
